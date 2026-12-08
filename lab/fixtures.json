@@ -1,0 +1,6 @@
+[
+  {"id":"L01","group":"baseline","diagnostic":"slope-low","program":{"scale":1,"offset":3},"fault":"scale.factor","patch":"set-scale-2","diagnostic_inputs":[0,2],"evaluation_inputs":[-12,-9,-1,1,3,8,13,20]},
+  {"id":"L02","group":"intermediate","diagnostic":"offset-low","program":{"scale":2,"offset":2},"fault":"bias.offset","patch":"set-offset-3","diagnostic_inputs":[0,2],"evaluation_inputs":[-17,-11,-2,1,6,9,14,23]},
+  {"id":"L03","group":"intermediate","diagnostic":"slope-high","program":{"scale":3,"offset":3},"fault":"scale.factor","patch":"set-scale-2","diagnostic_inputs":[0,2],"evaluation_inputs":[-19,-8,-4,1,3,11,19,26]},
+  {"id":"L04","group":"final","diagnostic":"offset-high","program":{"scale":2,"offset":4},"fault":"bias.offset","patch":"set-offset-3","diagnostic_inputs":[0,2],"evaluation_inputs":[-23,-9,-5,1,4,10,17,28]}
+]

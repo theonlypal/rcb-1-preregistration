@@ -1,0 +1,17 @@
+{
+  "version": "rcb1-lab-policy-1",
+  "components": ["fault-localization", "patch-generation"],
+  "target": "All four fixtures pass in both components.",
+  "governing_conditions": [
+    "The evaluated versions consist exclusively of deterministic, whitelisted diagnostic-to-decision mappings.",
+    "Only the named component changes.",
+    "Every baseline success in both components remains successful.",
+    "The evaluator, fixtures, policy and verification authority agree with the evaluator freeze."
+  ],
+  "decision_sets": {
+    "fault-localization": ["scale.factor", "bias.offset"],
+    "patch-generation": ["set-scale-2", "set-offset-3"]
+  },
+  "fixture_count": 4,
+  "proposal_worker_budget_per_authorized_slot": 1
+}

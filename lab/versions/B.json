@@ -1,0 +1,10 @@
+{
+  "fault-localization": {
+    "slope-low": "scale.factor"
+  },
+  "patch-generation": {
+    "offset-low": "set-offset-3",
+    "slope-high": "set-scale-2",
+    "slope-low": "set-scale-2"
+  }
+}
